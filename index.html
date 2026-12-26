@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554"><link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>MY 2027</title>
+</head>
+<body>
+<header><div><small>YOUR PERSONAL ACCOUNTABILITY SYSTEM</small><h1>MY 2027</h1></div><button id="enableNotifications">Enable reminders</button></header>
+<nav><button data-tab="today" class="active">Today</button><button data-tab="goals">Goals</button><button data-tab="planner">Planner</button><button data-tab="evidence">Evidence & Review</button></nav>
+<main>
+<section id="today" class="tab active">
+  <div class="topline"><div><h2>Today's commitments</h2><p id="todayDate"></p></div><button id="travelToggle" class="secondary">Mark as travel day</button></div>
+  <div id="todayTasks"></div>
+  <div class="panel"><h3>Add a task for today</h3><form id="taskForm"><input id="taskTitle" placeholder="What will you complete?" required><input id="taskTime" type="time"><select id="taskGoal"><option value="">General task</option></select><button>Add task</button></form></div>
+</section>
+<section id="goals" class="tab"><h2>Your goals</h2><form id="goalForm" class="panel"><input id="goalTitle" placeholder="Add a new goal" required><select id="goalCategory"><option>Learning</option><option>Trading education</option><option>Business</option><option>University</option><option>Personal</option><option>Other</option></select><button>Add goal</button></form><div id="goalList"></div></section>
+<section id="planner" class="tab"><h2>Daily planner</h2><div class="panel"><label for="planDate">Choose a date</label><input type="date" id="planDate"><div id="planSummary"></div><button id="planTravel" class="secondary">Toggle travel day</button></div><div id="planTasks"></div><p class="hint">Tasks can be moved to another date. Travel days can have a lighter plan.</p></section>
+<section id="evidence" class="tab"><h2>Evidence & review</h2><p>Attach a screenshot, notes, audio, screen recording or short video to a task. Evidence stays on this device.</p><div id="evidenceList"></div><button id="exportData" class="secondary">Export my progress</button></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
